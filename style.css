@@ -75,3 +75,44 @@ progress{width:100%;accent-color:var(--r)}label input{width:auto;margin-right:6p
     display: none;
   }
 }
+@media (max-width: 820px) {
+  /* Page ko side me hilne se roko */
+  html,
+  body {
+    overflow-x: clip;
+    overscroll-behavior: none;
+  }
+
+  /* Upar wala navbar fix */
+  header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: calc(76px + env(safe-area-inset-top));
+  }
+
+  body {
+    padding-top: calc(76px + env(safe-area-inset-top));
+  }
+
+  /* Neeche wala navbar fix */
+  .bot {
+    transform: translateZ(0);
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  /* Bottom nav se Profiles hatao */
+  .bot a[href="profiles.html"] {
+    display: none;
+  }
+
+  /* Band menu screen se bahar na nikle */
+  nav {
+    translate: 0 -10px;
+  }
+
+  nav.open {
+    translate: 0;
+  }
+}
