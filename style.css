@@ -189,3 +189,15 @@ progress{width:100%;accent-color:var(--r)}label input{width:auto;margin-right:6p
 
   .fab { bottom: calc(100px + env(safe-area-inset-bottom)); }
 }
+/* Banner + tips */
+.promo { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: center; max-width: 1100px; margin: auto; text-align: left; }
+.promo img { width: 100%; border-radius: 18px; border: 3px solid var(--g); }
+.promo h2 { text-align: left; margin-bottom: 14px; }
+.promo ul { list-style: none; margin-bottom: 18px; }
+.promo li { background: #fff; border-left: 4px solid var(--g); border-radius: 8px; padding: 9px 12px; margin-bottom: 8px; }
+
+@media (max-width: 820px) {
+  .promo { grid-template-columns: 1fr; gap: 18px; }
+  .promo h2, .promo > div { text-align: center; }
+  .promo li { text-align: left; }
+}
