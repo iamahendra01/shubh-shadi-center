@@ -229,3 +229,9 @@ progress{width:100%;accent-color:var(--r)}label input{width:auto;margin-right:6p
 .grid h3{font-size:.95rem;overflow-wrap:anywhere}.grid p{font-size:.8rem;line-height:1.5}
 .pc{padding:8px 8px 14px}.read{padding:0 0 14px}.plan .btn{padding:9px 12px;font-size:.75rem}
 }
+
+
+@media (max-width: 820px) {
+  body { padding-bottom: 0; }
+  footer { padding-bottom: calc(110px + env(safe-area-inset-bottom)); }
+}
